@@ -3,7 +3,7 @@ class IpTest {
 		public static void main (String args[]) {
 			// int y = 100;
 			IpPackage ip1 = IpPackage.getInstance(192,168,0,7);
-			ip1.test();
+			//ip1.test();
 			System.out.println("\nLa suite ...");
 			int x = 257;
 			
