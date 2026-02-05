@@ -79,12 +79,12 @@ public class IpPackage {
 
     // Même réseau ?
     public boolean estMemeReseau(IpPackage ip) {
-        return this.adresseReseau().ToString()
-                .equals(ip.adresseReseau().ToString());
+        return this.adresseReseau().toString()
+                .equals(ip.adresseReseau().toString());
     }
 
     // Affichage
-    public String ToString() {
+    public String toString() {
         return octet1 + "." + octet2 + "." + octet3 + "." + octet4;
     }
 }
